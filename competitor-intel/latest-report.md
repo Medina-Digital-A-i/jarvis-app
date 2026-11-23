@@ -1,15 +1,9 @@
-# JARVIS Competitor Watch — 2026-11-16
+# JARVIS Competitor Watch — 2026-11-23
 
-Tracked: 8 competitors + 5 TPS pages · generated 2026-11-16T20:53:30.395Z
+Tracked: 8 competitors + 5 TPS pages · generated 2026-11-23T22:30:20.367Z
 
 ## Changes since last run
-### Daigle Cleaning Systems
-- title changed:
-    - was: Commercial Cleaning Services for Your Business Needs - Daigle Cleaning Systems
-    - now: Commercial Cleaning Services in Albany, NY | Daigle Cleaning
-
-### Martinez Cleaning (post-construction)
-- new schema types: GeoCoordinates
+_No changes detected across the tracked set._
 
 ## Keyword encroachment board
 
@@ -87,7 +81,7 @@ Tracked: 8 competitors + 5 TPS pages · generated 2026-11-16T20:53:30.395Z
 - title (73 ch): Commercial Cleaning Services Albany, NY | JAN-PRO Cleaning & Disinfecting
 - h1: Commercial Cleaning Services Albany, NY
 - description (152 ch): JAN-PRO Cleaning & Disinfecting's commercial cleaning services Albany, NY provides best in class janitorial services in Albany to commercial facilities.
-- words ~1452 · tel:yes · form:yes · schema: none
+- words ~1460 · tel:yes · form:yes · schema: none
 
 ### Clean Method (Albany page)
 - url: https://cleanmethod.com/near-me/new-york/albany/
@@ -101,21 +95,21 @@ Tracked: 8 competitors + 5 TPS pages · generated 2026-11-16T20:53:30.395Z
 - title (60 ch): Commercial Cleaning Services in Albany, NY | Daigle Cleaning
 - h1: Commercial & Residential Cleaning Built on Standards
 - description (139 ch): Explore our commercial cleaning services with eco-friendly solutions for offices and homes. Experience cleanliness without harsh chemicals.
-- words ~1386 · tel:yes · form:yes · schema: GeoCoordinates, ImageObject, Place, PostalAddress, SearchAction, WebPage, WebSite
+- words ~1367 · tel:yes · form:yes · schema: GeoCoordinates, ImageObject, Place, PostalAddress, SearchAction, WebPage, WebSite
 
 ### Martinez Cleaning (post-construction)
 - url: https://www.martinezcleaningllc.com/services/post-construction-cleaning/
 - title (105 ch): Martinez Cleaning | Post Construction Cleaning Services for Albany, Troy, Schenectady & Saratoga New York
 - h1: Post Construction Cleaning Services
 - description (204 ch): Martinez Cleaning, LLC offers post-construction cleaning services in Albany for house and commercial buildings, Our team will make your living environment clean after a construction or renovation project.
-- words ~1307 · tel:yes · form:yes · schema: AdministrativeArea, AggregateRating, Article, BreadcrumbList, City, GeoCoordinates, ImageObject, ListItem, LocalBusiness, OpeningHoursSpecification, Organization, Person, PostalAddress, Service, WebPage, WebSite
+- words ~1314 · tel:yes · form:yes · schema: AdministrativeArea, AggregateRating, Article, BreadcrumbList, City, GeoCoordinates, ImageObject, ListItem, LocalBusiness, OpeningHoursSpecification, Organization, Person, PostalAddress, Service, WebPage, WebSite
 
 ### ABM Albany
 - url: https://locations.abm.com/ny/albany/
 - title (33 ch): Facility services in Albany - ABM
 - h1: Albany
 - description (0 ch): (none)
-- words ~1833 · tel:yes · form:yes · schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem, Organization, SearchAction, Service, WebPage, WebSite
+- words ~1832 · tel:yes · form:yes · schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem, Organization, SearchAction, Service, WebPage, WebSite
 
 ### Olsen's Property Maintenance
 - url: https://olsensproperty.com/commercial/
