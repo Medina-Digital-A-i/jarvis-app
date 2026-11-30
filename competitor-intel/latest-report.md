@@ -1,6 +1,6 @@
-# JARVIS Competitor Watch — 2026-11-23
+# JARVIS Competitor Watch — 2026-11-30
 
-Tracked: 8 competitors + 5 TPS pages · generated 2026-11-23T22:30:20.367Z
+Tracked: 8 competitors + 5 TPS pages · generated 2026-11-30T23:58:29.677Z
 
 ## Changes since last run
 _No changes detected across the tracked set._
@@ -95,7 +95,7 @@ _No changes detected across the tracked set._
 - title (60 ch): Commercial Cleaning Services in Albany, NY | Daigle Cleaning
 - h1: Commercial & Residential Cleaning Built on Standards
 - description (139 ch): Explore our commercial cleaning services with eco-friendly solutions for offices and homes. Experience cleanliness without harsh chemicals.
-- words ~1367 · tel:yes · form:yes · schema: GeoCoordinates, ImageObject, Place, PostalAddress, SearchAction, WebPage, WebSite
+- words ~1364 · tel:yes · form:yes · schema: GeoCoordinates, ImageObject, Place, PostalAddress, SearchAction, WebPage, WebSite
 
 ### Martinez Cleaning (post-construction)
 - url: https://www.martinezcleaningllc.com/services/post-construction-cleaning/
@@ -109,7 +109,7 @@ _No changes detected across the tracked set._
 - title (33 ch): Facility services in Albany - ABM
 - h1: Albany
 - description (0 ch): (none)
-- words ~1832 · tel:yes · form:yes · schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem, Organization, SearchAction, Service, WebPage, WebSite
+- words ~1838 · tel:yes · form:yes · schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem, Organization, SearchAction, Service, WebPage, WebSite
 
 ### Olsen's Property Maintenance
 - url: https://olsensproperty.com/commercial/
