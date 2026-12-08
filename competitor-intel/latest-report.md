@@ -1,6 +1,6 @@
-# JARVIS Competitor Watch — 2026-11-30
+# JARVIS Competitor Watch — 2026-12-08
 
-Tracked: 8 competitors + 5 TPS pages · generated 2026-11-30T23:58:29.677Z
+Tracked: 8 competitors + 5 TPS pages · generated 2026-12-08T00:24:53.787Z
 
 ## Changes since last run
 _No changes detected across the tracked set._
@@ -23,7 +23,7 @@ _No changes detected across the tracked set._
 
 | Metric | TPS Pro (avg of money pages) | Field (avg of reachable competitors) |
 |---|---|---|
-| Word count | 1531 | 1405 |
+| Word count | 1531 | 1403 |
 | Has tel: click-to-call | 100% | 100% |
 | Has lead form | 100% | 71% |
 | Schema types per page | 9 | 8 |
@@ -81,7 +81,7 @@ _No changes detected across the tracked set._
 - title (73 ch): Commercial Cleaning Services Albany, NY | JAN-PRO Cleaning & Disinfecting
 - h1: Commercial Cleaning Services Albany, NY
 - description (152 ch): JAN-PRO Cleaning & Disinfecting's commercial cleaning services Albany, NY provides best in class janitorial services in Albany to commercial facilities.
-- words ~1460 · tel:yes · form:yes · schema: none
+- words ~1456 · tel:yes · form:yes · schema: none
 
 ### Clean Method (Albany page)
 - url: https://cleanmethod.com/near-me/new-york/albany/
@@ -109,7 +109,7 @@ _No changes detected across the tracked set._
 - title (33 ch): Facility services in Albany - ABM
 - h1: Albany
 - description (0 ch): (none)
-- words ~1838 · tel:yes · form:yes · schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem, Organization, SearchAction, Service, WebPage, WebSite
+- words ~1829 · tel:yes · form:yes · schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem, Organization, SearchAction, Service, WebPage, WebSite
 
 ### Olsen's Property Maintenance
 - url: https://olsensproperty.com/commercial/
